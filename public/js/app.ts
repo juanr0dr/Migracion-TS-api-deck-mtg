@@ -1,3 +1,4 @@
+export {};
 const API_BASE_URL: string = window.location.origin;
 let currentDeckIdForModal: string | null = null;
 
